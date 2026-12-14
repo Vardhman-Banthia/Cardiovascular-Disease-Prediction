@@ -1,0 +1,11 @@
+Evaluation Metric,Best Algorithm,Best Score
+Accuracy,Support Vector Machine,0.7321783170282924
+Precision,Support Vector Machine,0.760163278907031
+Recall,Random Forest,0.6948111646379583
+Specificity,Support Vector Machine,0.792114954148314
+F1-score,Support Vector Machine,0.7128767016269213
+ROC-AUC,Logistic Regression,0.7905424109591306
+Balanced Accuracy,Support Vector Machine,0.7316217767100928
+Average Precision,Logistic Regression,0.771120889468283
+MCC,Support Vector Machine,0.46690058620264274
+Cohen Kappa,Support Vector Machine,0.46373870552659624

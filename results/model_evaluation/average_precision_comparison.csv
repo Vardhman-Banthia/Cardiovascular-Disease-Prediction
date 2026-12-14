@@ -1,0 +1,6 @@
+Algorithm,Average Precision
+Logistic Regression,0.771120889468283
+Support Vector Machine,0.7706922724368497
+Random Forest,0.7553607523076055
+K-Nearest Neighbors,0.7042056354046335
+Decision Tree,0.5818138882531844

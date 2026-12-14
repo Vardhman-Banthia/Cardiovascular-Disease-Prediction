@@ -1,0 +1,6 @@
+Algorithm,True Negatives,False Positives,False Negatives,True Positives,Total Predictions
+Support Vector Machine,21940,5758,8943,18250,54891
+Logistic Regression,21793,5905,9071,18122,54891
+Random Forest,20210,7488,8299,18894,54891
+K-Nearest Neighbors,19743,7955,8600,18593,54891
+Decision Tree,17745,9953,10062,17131,54891

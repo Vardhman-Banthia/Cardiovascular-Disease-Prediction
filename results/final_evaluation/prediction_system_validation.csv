@@ -1,0 +1,9 @@
+Validation Check,Status
+Correct number of input features,PASSED
+Correct feature order,PASSED
+No missing input values,PASSED
+Correct BMI calculation,PASSED
+Valid predicted classes,PASSED
+Valid model score range,PASSED
+Model scores sum to 100,PASSED
+Correct selected algorithm,PASSED

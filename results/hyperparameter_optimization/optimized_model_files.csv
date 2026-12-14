@@ -1,0 +1,6 @@
+Algorithm,File,Size (MB),CV Accuracy (%)
+Logistic Regression,models\optimized\logistic_regression.joblib,0.0017042160034179688,72.7205088552646
+Decision Tree,models\optimized\decision_tree.joblib,0.008257865905761719,72.9136060937719
+Random Forest,models\optimized\random_forest.joblib,8.753846168518066,73.42734926535111
+K-Nearest Neighbors,models\optimized\k_nearest_neighbors.joblib,3.069584846496582,72.93911065625758
+Support Vector Machine,models\optimized\support_vector_machine.joblib,0.8162908554077148,73.2488218176898

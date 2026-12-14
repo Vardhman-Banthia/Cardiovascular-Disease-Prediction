@@ -1,0 +1,21 @@
+Experiment ID,Algorithm,Feature Set,Number of Features,CV Folds,Scaling,Status
+1,Logistic Regression,Baseline,11,5,True,Completed
+2,Logistic Regression,Fully Engineered,14,5,True,Completed
+3,Logistic Regression,BMI Enhanced,12,5,True,Completed
+4,Logistic Regression,Compact,10,5,True,Completed
+5,K-Nearest Neighbors,Baseline,11,5,True,Completed
+6,K-Nearest Neighbors,Fully Engineered,14,5,True,Completed
+7,K-Nearest Neighbors,BMI Enhanced,12,5,True,Completed
+8,K-Nearest Neighbors,Compact,10,5,True,Completed
+9,Support Vector Machine,Baseline,11,5,True,Completed
+10,Support Vector Machine,Fully Engineered,14,5,True,Completed
+11,Support Vector Machine,BMI Enhanced,12,5,True,Completed
+12,Support Vector Machine,Compact,10,5,True,Completed
+13,Decision Tree,Baseline,11,5,False,Completed
+14,Decision Tree,Fully Engineered,14,5,False,Completed
+15,Decision Tree,BMI Enhanced,12,5,False,Completed
+16,Decision Tree,Compact,10,5,False,Completed
+17,Random Forest,Baseline,11,5,False,Completed
+18,Random Forest,Fully Engineered,14,5,False,Completed
+19,Random Forest,BMI Enhanced,12,5,False,Completed
+20,Random Forest,Compact,10,5,False,Completed

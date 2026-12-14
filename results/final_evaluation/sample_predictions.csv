@@ -1,0 +1,4 @@
+Test Case,Model,Predicted Class,Prediction,No Disease Model Score (%),Disease Model Score (%),BMI,Warnings,Disclaimer
+Synthetic Case 1,Random Forest,0,No Disease Class Predicted,88.2374,11.7626,22.49,[],Educational ML prediction only. Not a medical diagnosis or calibrated clinical risk estimate.
+Synthetic Case 2,Random Forest,1,Disease Class Predicted,12.7837,87.2163,33.79,[],Educational ML prediction only. Not a medical diagnosis or calibrated clinical risk estimate.
+Synthetic Case 3,Random Forest,1,Disease Class Predicted,45.4336,54.5664,28.91,[],Educational ML prediction only. Not a medical diagnosis or calibrated clinical risk estimate.

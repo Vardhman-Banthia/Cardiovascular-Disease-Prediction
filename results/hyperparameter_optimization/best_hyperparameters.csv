@@ -1,0 +1,71 @@
+Algorithm,Hyperparameter,Selected Value
+Logistic Regression,C,1.0
+Logistic Regression,class_weight,None
+Logistic Regression,dual,False
+Logistic Regression,fit_intercept,True
+Logistic Regression,intercept_scaling,1
+Logistic Regression,l1_ratio,None
+Logistic Regression,max_iter,2000
+Logistic Regression,multi_class,deprecated
+Logistic Regression,n_jobs,None
+Logistic Regression,penalty,l2
+Logistic Regression,random_state,42
+Logistic Regression,solver,lbfgs
+Logistic Regression,tol,0.0001
+Logistic Regression,verbose,0
+Logistic Regression,warm_start,False
+Decision Tree,ccp_alpha,0.0
+Decision Tree,class_weight,None
+Decision Tree,criterion,entropy
+Decision Tree,max_depth,7
+Decision Tree,max_features,None
+Decision Tree,max_leaf_nodes,None
+Decision Tree,min_impurity_decrease,0.0
+Decision Tree,min_samples_leaf,50
+Decision Tree,min_samples_split,2
+Decision Tree,min_weight_fraction_leaf,0.0
+Decision Tree,monotonic_cst,None
+Decision Tree,random_state,42
+Decision Tree,splitter,best
+Random Forest,bootstrap,True
+Random Forest,ccp_alpha,0.0
+Random Forest,class_weight,None
+Random Forest,criterion,entropy
+Random Forest,max_depth,16
+Random Forest,max_features,sqrt
+Random Forest,max_leaf_nodes,None
+Random Forest,max_samples,None
+Random Forest,min_impurity_decrease,0.0
+Random Forest,min_samples_leaf,20
+Random Forest,min_samples_split,5
+Random Forest,min_weight_fraction_leaf,0.0
+Random Forest,monotonic_cst,None
+Random Forest,n_estimators,200
+Random Forest,n_jobs,-1
+Random Forest,oob_score,False
+Random Forest,random_state,42
+Random Forest,verbose,0
+Random Forest,warm_start,False
+K-Nearest Neighbors,algorithm,auto
+K-Nearest Neighbors,leaf_size,30
+K-Nearest Neighbors,metric,minkowski
+K-Nearest Neighbors,metric_params,None
+K-Nearest Neighbors,n_jobs,-1
+K-Nearest Neighbors,n_neighbors,101
+K-Nearest Neighbors,p,2
+K-Nearest Neighbors,weights,uniform
+Support Vector Machine,C,1.0
+Support Vector Machine,break_ties,False
+Support Vector Machine,cache_size,512
+Support Vector Machine,class_weight,None
+Support Vector Machine,coef0,0.0
+Support Vector Machine,decision_function_shape,ovr
+Support Vector Machine,degree,3
+Support Vector Machine,gamma,0.1
+Support Vector Machine,kernel,rbf
+Support Vector Machine,max_iter,-1
+Support Vector Machine,probability,False
+Support Vector Machine,random_state,42
+Support Vector Machine,shrinking,True
+Support Vector Machine,tol,0.001
+Support Vector Machine,verbose,False

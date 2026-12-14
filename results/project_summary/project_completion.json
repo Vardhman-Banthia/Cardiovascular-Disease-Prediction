@@ -1,0 +1,16 @@
+{
+    "project": "Cardiovascular Disease Prediction",
+    "developer": "Vardhman Banthia",
+    "total_phases": 13,
+    "completed_phases": 13,
+    "completion_percentage": 100,
+    "final_model": "Random Forest",
+    "cv_accuracy": 0.734273492653511,
+    "test_accuracy": 0.7384649026897004,
+    "roc_auc": 0.8038632114998953,
+    "validation_checks_passed": 38,
+    "validation_checks_total": 38,
+    "clinical_validation": false,
+    "status": "COMPLETED",
+    "completion_date": "2026-12-14T13:51:47.066366"
+}

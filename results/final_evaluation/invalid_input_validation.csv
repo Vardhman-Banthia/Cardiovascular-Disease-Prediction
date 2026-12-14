@@ -1,0 +1,12 @@
+Test Case,Status,Message
+Negative age,PASSED,Age must be between 18 and 100.
+Invalid height,PASSED,Height must be between 100 and 250.
+Negative weight,PASSED,Weight must be between 30 and 250.
+Invalid gender,PASSED,"Gender must be one of [1, 2]."
+Invalid cholesterol,PASSED,"Cholesterol must be one of [1, 2, 3]."
+Invalid glucose,PASSED,"Glucose must be one of [1, 2, 3]."
+Invalid smoking,PASSED,"Smoking must be one of [0, 1]."
+Invalid alcohol,PASSED,"Alcohol must be one of [0, 1]."
+Invalid activity,PASSED,"Physical Activity must be one of [0, 1]."
+Inconsistent blood pressure,PASSED,Systolic BP must exceed diastolic BP.
+Non-finite age,PASSED,Age must be a finite numeric value.

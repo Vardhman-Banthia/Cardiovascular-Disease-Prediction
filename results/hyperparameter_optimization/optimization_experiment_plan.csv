@@ -1,0 +1,6 @@
+Algorithm,Search Method,Possible Configurations,Configurations Evaluated,CV Folds,Total CV Fits
+Logistic Regression,Grid Search,12,12,5,60
+Decision Tree,Randomized Search,840,40,5,200
+Random Forest,Randomized Search,2160,30,5,150
+K-Nearest Neighbors,Grid Search,28,28,5,140
+Support Vector Machine,Grid Search,5,5,5,25

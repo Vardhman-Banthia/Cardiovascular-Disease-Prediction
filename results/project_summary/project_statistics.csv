@@ -1,0 +1,20 @@
+Parameter,Value
+Original Dataset Records,70000
+Cleaned Dataset Records,68610
+Removed Records,1390
+Data Retention (%),98.0143
+Original Dataset Columns,13
+Engineered Input Features,14
+Final Model Features,12
+Training Records,54891
+Testing Records,13719
+Training Percentage,80.0044
+Testing Percentage,19.9956
+Feature Sets Evaluated,4
+Machine Learning Algorithms,5
+Initial Model Configurations,20
+Cross-Validation Folds,5
+Hyperparameter Configurations,115
+Hyperparameter CV Fits,575
+Final Algorithm,Random Forest
+Final Model Size (MB),9.0018

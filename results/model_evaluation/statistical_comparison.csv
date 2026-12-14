@@ -1,0 +1,2 @@
+Algorithm A,Algorithm B,Mean Accuracy A,Mean Accuracy B,Mean Difference (pp),Wilcoxon Statistic,P-value
+Support Vector Machine,Logistic Regression,0.7321786310568287,0.7271683702341206,0.5010260822708057,0.0,0.0625

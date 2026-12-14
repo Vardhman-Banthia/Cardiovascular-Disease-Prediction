@@ -1,0 +1,59 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+cardio_ml/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Original dataset
+cardio_train.csv
+
+# Intermediate trained models
+models/initial/
+models/optimized/
+
+# Individual prediction records
+results/final_evaluation/predictions/
+results/model_evaluation/*predictions*.csv
+
+# Internal experimental artifacts
+results/experiment_split_configuration.joblib
+results/hyperparameter_optimization/selected_model_before_testing.joblib
+
+# Archives
+*.zip
+*.rar
+*.7z
+# Additional privacy and internal file exclusions
+results/model_evaluation/predictions/
+results/project_summary/project_file_inventory.csv
+models/final/cardiovascular_disease_prediction.joblib
+/cular*

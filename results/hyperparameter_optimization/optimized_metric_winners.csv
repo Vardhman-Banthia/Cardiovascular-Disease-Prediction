@@ -1,0 +1,8 @@
+Metric,Best Algorithm,Best Score
+accuracy,Random Forest,0.734273492653511
+precision,Decision Tree,0.7679533077607975
+recall,Random Forest,0.6880960202277533
+specificity,Decision Tree,0.8070423567832048
+f1,Random Forest,0.7195376569716184
+roc_auc,Random Forest,0.8000073026091673
+balanced_accuracy,Random Forest,0.7338625396831269

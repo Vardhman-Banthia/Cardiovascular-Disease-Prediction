@@ -1,0 +1,6 @@
+Algorithm,Parameters Checked,Invalid Parameters,Status
+Logistic Regression,4,0,PASSED
+Decision Tree,5,0,PASSED
+Random Forest,6,0,PASSED
+K-Nearest Neighbors,3,0,PASSED
+Support Vector Machine,4,0,PASSED

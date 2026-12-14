@@ -1,0 +1,6 @@
+Algorithm,Parameters,Objective,Search Strategy
+Logistic Regression,"C, penalty, solver",Optimize regularization,GridSearchCV
+Decision Tree,"max_depth, min_samples_split, min_samples_leaf, ccp_alpha",Control overfitting,GridSearchCV
+Random Forest,"n_estimators, max_depth, min_samples_leaf, max_features",Improve generalization,RandomizedSearchCV
+K-Nearest Neighbors,"n_neighbors, weights, p",Optimize neighborhood classification,GridSearchCV
+Support Vector Machine,"C, gamma",Optimize nonlinear decision boundary,Limited RandomizedSearchCV

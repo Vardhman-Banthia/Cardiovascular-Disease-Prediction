@@ -1,0 +1,6 @@
+Algorithm,ROC-AUC
+Logistic Regression,0.7905424109591306
+Support Vector Machine,0.7896938819749151
+Random Forest,0.7718772540824845
+K-Nearest Neighbors,0.7457572687795129
+Decision Tree,0.6353414822617127

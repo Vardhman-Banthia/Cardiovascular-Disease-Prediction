@@ -1,0 +1,20 @@
+Feature,Description,Processing
+id,Patient record identifier,Removed
+age,Age in days,Converted into years
+gender,Dataset gender code: 1 or 2,Retained
+height,Height in centimeters,Retained
+weight,Weight in kilograms,Retained
+ap_hi,Systolic blood pressure,Retained
+ap_lo,Diastolic blood pressure,Retained
+cholesterol,"Cholesterol category: 1, 2, 3",Retained
+gluc,"Glucose category: 1, 2, 3",Retained
+smoke,Smoking indicator: 0 or 1,Retained
+alco,Alcohol indicator: 0 or 1,Retained
+active,Physical activity indicator: 0 or 1,Retained
+cardio,Cardiovascular disease target: 0 or 1,Target
+age_years,Age in years,Engineered
+bmi,Body Mass Index,Engineered
+pulse_pressure,Systolic minus diastolic BP,Engineered
+map,Mean arterial pressure,Engineered
+age_group,Categorized age group,EDA only
+bmi_category,Categorized BMI,EDA only

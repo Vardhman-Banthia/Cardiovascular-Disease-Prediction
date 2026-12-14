@@ -1,0 +1,6 @@
+Algorithm,Mean Training Accuracy,Optimized CV Accuracy,Generalization Gap (pp),Selection Status,Assessment,Phase 10 Generalization Gap (pp),Observed Gap Reduction (pp)
+Random Forest,0.7573828288054314,0.734273492653511,2.3109336151920346,Optimized Configuration,Small Generalization Gap,28.72416154860286,26.413227933410827
+Support Vector Machine,0.7401577684176915,0.732488218176898,0.7669550240793521,Optimized Configuration,Minimal Generalization Gap,0.6635590377875622,-0.10339598629178992
+K-Nearest Neighbors,0.7345193322620572,0.7293911065625759,0.5128225699481348,Optimized Configuration,Minimal Generalization Gap,8.671686600323447,8.158864030375312
+Decision Tree,0.7327749742019957,0.7291360609377191,0.36389132642765665,Optimized Configuration,Minimal Generalization Gap,36.43219647387603,36.06830514744838
+Logistic Regression,,0.727205088552646,,Original Configuration Retained,Not measured on matching folds,0.027328802186739,
